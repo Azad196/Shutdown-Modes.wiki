@@ -35,3 +35,26 @@
 ### After rollback/commit the transaction, then only the database got closed.
 
 <img width="1637" height="985" alt="image" src="https://github.com/user-attachments/assets/a02241b6-1948-4664-9ba0-954081d0794b" />
+
+## Shutdown Immediate:
+
+### This is the most frequently used method for planned, fast shutdowns, especially when you need to take control and cannot wait for users.
+
+### Command: SHUTDOWN IMMEDIATE
+
+### For most planned maintenance, backups, or when you need to shut down the database quickly and predictably. It's safe because it brings the database to a consistent state, but the rollback of large transactions can make it take longer.
+
+<img width="1633" height="983" alt="image" src="https://github.com/user-attachments/assets/3bb792e5-fc01-4694-a402-318affcde110" />
+
+### Even if there is no commit/rollback on transaction, the database will be closed.
+
+## Shutdown Abort:
+
+### This is the fastest but most unsafe shutdown method, equivalent to a database crash.
+
+### Command: SHUTDOWN ABORT
+
+### Only as a last resort when the database is hanging, unresponsive, or when other shutdown methods have failed. Also used in emergencies where the system must be powered down instantly (e.g., hardware failure). Never use it for a routine shutdown.
+
+<img width="1640" height="987" alt="image" src="https://github.com/user-attachments/assets/7b4956bc-1787-431e-bdf4-ffcbe608ebe5" />
+
