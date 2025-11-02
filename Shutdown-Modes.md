@@ -27,3 +27,11 @@
 ### Command: SHUTDOWN TRANSACTIONAL
 
 ### When you need to shut down the database more quickly than NORMAL but must allow active transactions to finish to prevent data loss. For example, before applying a patch where users have long-running sessions but you don't want to interrupt their current unit of work.
+
+<img width="1636" height="987" alt="image" src="https://github.com/user-attachments/assets/f2966e50-a112-418d-b3d6-4e16e35e21de" />
+
+.
+
+### After rollback/commit the transaction, then only the database got closed.
+
+<img width="1637" height="985" alt="image" src="https://github.com/user-attachments/assets/a02241b6-1948-4664-9ba0-954081d0794b" />
