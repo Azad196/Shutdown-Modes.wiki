@@ -12,5 +12,18 @@
 
 ## Shutdown Normal:
 
-When there 
+### This is the default and safest shutdown method.
 
+### Command: SHUTDOWN or SHUTDOWN NORMAL
+
+### During planned maintenance windows where you can afford to wait for users to finish their work and log out. It can take an indefinite amount of time if a user remains connected. 
+
+<img width="1641" height="992" alt="image" src="https://github.com/user-attachments/assets/48430ff5-da12-4d9a-8b87-37662159ec56" />
+
+## Shutdown Transactional:
+
+### This mode is a compromise between safety and speed. It allows current transactions to complete but does not wait for the entire user session to end.
+
+### Command: SHUTDOWN TRANSACTIONAL
+
+### When you need to shut down the database more quickly than NORMAL but must allow active transactions to finish to prevent data loss. For example, before applying a patch where users have long-running sessions but you don't want to interrupt their current unit of work.
